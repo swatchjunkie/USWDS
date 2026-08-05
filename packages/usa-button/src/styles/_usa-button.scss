@@ -7,6 +7,9 @@ $button-stroke: inset 0 0 0 units($theme-button-stroke-width);
 
 // Buttons
 .usa-button {
+  text-transform: uppercase;
+letter-spacing: 0.05em;
+
   @include border-box-sizing;
   @include typeset($theme-button-font-family, null, 1);
   @include set-text-and-bg("primary", $context: $button-context);
@@ -236,3 +239,4 @@ $button-stroke: inset 0 0 0 units($theme-button-stroke-width);
 .usa-button--unstyled {
   @include button-unstyled;
 }
+
